@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent Prompts for Business Teams | 2026 Comparison</title>
+    <meta name="description" content="AI agent prompts for business teams comparison 2026. Compare Agency-Agents, prompt libraries, and AI employee frameworks.">
+    <meta name="keywords" content="AI agent prompts, AI employee, prompt library, business AI agents, Claude prompts, AI agency">
+    <meta property="og:title" content="AI Agent Prompts for Business Teams | 2026 Comparison">
+    <meta property="og:description" content="Compare top AI agent prompt libraries for business. Internal KD 87.">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "AI Agent Prompts for Business Teams 2026",
+        "description": "Compare Agency-Agents and prompt libraries for business AI agents",
+        "author": {"@type": "Organization", "name": "Yan Labs"},
+        "datePublished": "2026-03-30",
+        "proficiencyLevel": "Beginner"
+    }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #8b5cf6;
+            --primary-dark: #7c3aed;
+            --bg-dark: #0f0f1a;
+            --bg-card: #1a1a2e;
+            --bg-elevated: #252542;
+            --text: #f5f5ff;
+            --text-muted: #a5a5c7;
+            --border: #2d2d4a;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 80px 0 60px;
+            text-align: center;
+            background: linear-gradient(180deg, #141428 0%, var(--bg-dark) 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #c4b5fd 0%, #8b5cf6 50%, #7c3aed 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        main {
+            padding: 60px 0;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+            color: var(--text);
+        }
+
+        section > p {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stats {
+            padding: 40px 0;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .stat-num {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .comparison-table {
+            overflow-x: auto;
+            background: var(--bg-card);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: var(--bg-elevated);
+            font-weight: 600;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            color: var(--text);
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .feature-card ul {
+            list-style: none;
+        }
+
+        .feature-card li {
+            padding: 8px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .feature-card li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .use-case-card h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .use-case-card ul {
+            list-style: none;
+        }
+
+        .use-case-card li {
+            padding: 8px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-card li:last-child {
+            border-bottom: none;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 40px;
+            background: var(--bg-card);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 32px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            section h2 {
+                font-size: 1.5rem;
+            }
+            .stat-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stat-grid {
+                grid-template-columns: 1fr;
+            }
+            .use-case-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="badge">Prompt Library</span>
+            <h1>Agency-Agents</h1>
+            <p class="subtitle">AI Agency Prompt Library</p>
+            <p class="tagline">Specialized prompts for building AI employee agents</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>What is Agency-Agents?</h2>
+            <p>Agency-Agents is a comprehensive prompt library for creating specialized AI agents that function as digital employees. It provides pre-built prompts for various business roles, enabling companies to deploy AI workers quickly.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <span class="stat-num">500+</span>
+                    <span class="stat-label">Prompts Available</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">50+</span>
+                    <span class="stat-label">Role Types</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">10K+</span>
+                    <span class="stat-label">Active Users</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">MIT</span>
+                    <span class="stat-label">License</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Comparison: AI Agent Prompt Libraries</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Agency-Agents</th>
+                            <th>Awesome Prompts</th>
+                            <th>PromptHub</th>
+                            <th>LangChain</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Prompt Count</td>
+                            <td class="highlight">500+</td>
+                            <td>1,000+</td>
+                            <td>300+</td>
+                            <td>50+</td>
+                        </tr>
+                        <tr>
+                            <td>Business Focus</td>
+                            <td class="highlight">Yes</td>
+                            <td>No</td>
+                            <td>Yes</td>
+                            <td>No</td>
+                        </tr>
+                        <tr>
+                            <td>Role Templates</td>
+                            <td class="highlight">50+</td>
+                            <td>20+</td>
+                            <td>30+</td>
+                            <td>10+</td>
+                        </tr>
+                        <tr>
+                            <td>Customization</td>
+                            <td class="highlight">High</td>
+                            <td>Medium</td>
+                            <td>High</td>
+                            <td>High</td>
+                        </tr>
+                        <tr>
+                            <td>Documentation</td>
+                            <td class="highlight">Full</td>
+                            <td>Basic</td>
+                            <td>Full</td>
+                            <td>Full</td>
+                        </tr>
+                        <tr>
+                            <td>Use Case Coverage</td>
+                            <td class="highlight">Business</td>
+                            <td>General</td>
+                            <td>Developer</td>
+                            <td>Technical</td>
+                        </tr>
+                        <tr>
+                            <td>Open Source</td>
+                            <td class="highlight">Yes</td>
+                            <td class="highlight">Yes</td>
+                            <td>No</td>
+                            <td class="highlight">Yes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Core Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Role Templates</h3>
+                    <ul>
+                        <li>Developer assistant</li>
+                        <li>Customer support agent</li>
+                        <li>Content writer</li>
+                        <li>Data analyst</li>
+                        <li>Marketing specialist</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Prompt Engineering</h3>
+                    <ul>
+                        <li>System prompts</li>
+                        <li>Few-shot examples</li>
+                        <li>Chain-of-thought</li>
+                        <li>Role-playing guides</li>
+                        <li>Output格式化</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Integration</h3>
+                    <ul>
+                        <li>Claude Code ready</li>
+                        <li>OpenAI compatible</li>
+                        <li>API templates</li>
+                        <li>Webhook support</li>
+                        <li>CLI integration</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Management</h3>
+                    <ul>
+                        <li>Prompt versioning</li>
+                        <li>Team sharing</li>
+                        <li>Usage analytics</li>
+                        <li>A/B testing</li>
+                        <li>Performance tracking</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Use Cases</h2>
+            <div class="use-case-grid">
+                <div class="use-case-card">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li>Support automation</li>
+                        <li>FAQ handling</li>
+                        <li>Ticket routing</li>
+                        <li>Response generation</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>Content Creation</h3>
+                    <ul>
+                        <li>Blog posts</li>
+                        <li>Social media</li>
+                        <li>Email campaigns</li>
+                        <li>Product descriptions</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>Development</h3>
+                    <ul>
+                        <li>Code review</li>
+                        <li>Bug detection</li>
+                        <li>Documentation</li>
+                        <li>Testing assistance</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Quick Start</h2>
+            <pre style="background: var(--bg-card); padding: 24px; border-radius: 12px; overflow-x: auto; border: 1px solid var(--border);">
+<code># Install Agency-Agents
+npm install agency-agents
+
+# Use a prompt template
+import { Agent } from 'agency-agents';
+
+const agent = new Agent({
+  role: 'customer-support',
+  template: 'professional'
+});
+
+const response = await agent.run(
+  "Help customer with order issue"
+);</code></pre>
+        </section>
+
+        <section class="cta">
+            <h2>Get Started with Agency-Agents</h2>
+            <p>Build AI employees for your business</p>
+            <a href="https://github.com" class="btn" target="_blank">View on GitHub</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>AI Agent Prompts for Business Teams Comparison 2026</p>
+            <p>Built by Yan Labs</p>
+        </div>
+    </footer>
+</body>
+</html>
